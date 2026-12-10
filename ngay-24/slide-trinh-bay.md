@@ -29,7 +29,7 @@ Số của kịch bản cơ sở, trừ dòng ghi "xấu". Giữ nguyên chữ �
 ## Slide 3 · Rủi ro
 
 - **Biến nguy hiểm nhất (`Doanh thu bình quân giảm`):** giảm 20% làm NPV giảm 2.900,6 triệu xuống **-1.965,1 triệu** và hết tiền tháng 8. Rủi ro này dễ xảy ra vì 64,9% doanh thu phụ thuộc vào văn phòng lớn đang trả vượt 70% lương; nếu nhóm này rời bỏ, NPV rơi xuống **-3.827,4 triệu** và hết tiền tháng 7.
-- **Kế hoạch cắt giảm nếu hụt dòng tiền trước tháng 12:** hoãn tuyển nhân sự mới và cắt giảm 50% chi phí bán hàng để hạ chi phí cố định xuống dưới 140 triệu/tháng.
+- **Dòng tiền & kế hoạch cắt giảm:** kịch bản cơ sở **không hết tiền** trong 24 tháng (tiền mặt thấp nhất **173,3 triệu**, hoàn vốn tháng 21), nhưng kịch bản xấu hết tiền ở **tháng 7** (tiền mặt thấp nhất **-3.088,7 triệu**); nếu hụt dòng tiền trước tháng 12, hoãn tuyển nhân sự mới và cắt giảm 50% chi phí bán hàng để hạ chi phí cố định xuống dưới 140 triệu/tháng.
 - **Luật xử lý:** NẾU doanh thu bình quân dưới 3.713.926 đồng/khách/tháng, TRONG 2 tháng liên tiếp trên ít nhất 15 văn phòng, THÌ dừng mở rộng bán mới, cắt giảm chi phí bán hàng và thiết kế lại bậc gói cho văn phòng lớn, KHÔNG THÌ không giảm giá gói cơ bản hay bán không giới hạn dưới giá sàn 2.113 đồng/hoá đơn để giữ khách.
 - **Mức cảnh báo tự tính theo dõi hằng tuần** (trưởng nhóm sản phẩm và kinh doanh theo dõi): doanh thu bình quân tối thiểu **3.713.926 đ/khách/tháng**; biên gộp tối thiểu **62,3%**; CAC tối đa **11.097.587 đ**; khách mới tháng đầu tối thiểu **10,1 khách** (làm tròn 11 khách); chi phí cố định tối đa **245.357.465 đ/tháng**; trần chia đối tác **6,5%**.
 
